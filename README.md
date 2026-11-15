@@ -1,4 +1,4 @@
-# applemapupdate
+# Apple Map updater app
 
 Every 3 months a GitHub Action checks the restaurants in `restaurants.yml`
 (closed? moved? gone?) and scans for new openings, then opens a GitHub Issue
