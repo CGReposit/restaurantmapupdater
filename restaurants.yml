@@ -1,14 +1,14 @@
-# Your restaurant list. This is the source of truth for your Apple Maps Guide.
+# This file and any published reports are visible to everyone in a public repo.
 city: "Amsterdam, Netherlands"
 
-# Used by the "new openings" scan. Edit to taste.
+# Optional web search for recent or upcoming openings.
 criteria: >
   Independent restaurants (no chains) with strong reviews or press coverage,
   any cuisine, mid-range to fine dining.
 
-# Add your places below. place_id is optional: leave it out and the script will
-# look the place up by name + city and print the id so you can pin it here.
-restaurants: []
+# Uncomment the example and replace it with a restaurant from your Guide.
+# Add another "- name" block for each location. Keep the indentation.
+restaurants:
   # - name: "Example Restaurant"
-  #   address: "Example Straat 1, Amsterdam"   # optional, helps matching
-  #   place_id: ""                             # optional, Google Places ID
+  #   address: "Example Straat 1, Amsterdam"  # optional, helps matching
+  #   place_id: ""                           # optional, omit until verified
